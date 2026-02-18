@@ -1,0 +1,27 @@
+{
+  "name": "ucp-demo",
+  "version": "1.0.0",
+  "description": "Universal Commerce Protocol (UCP) Demo - A working example of UCP merchant implementation",
+  "type": "module",
+  "main": "dist/server.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "client": "tsx src/client.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.8",
+    "hono": "^4.6.0",
+    "uuid": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
